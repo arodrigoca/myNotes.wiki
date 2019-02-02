@@ -1,3 +1,6 @@
+HC-05 usually have the key button and all the pins soldered. HC-06 usually have only 4 pins soldered and no key button.
+
+
 putting stock HC-05 in AT mode:
 
 Upload this code to an uno. Then, power the module holding the button (key pin). LED should flash every 2 seconds.
