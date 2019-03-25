@@ -1,7 +1,6 @@
 To program the module, pick up an ftdi uart to serial and:
 
-FTDI---------------ESP-01
-
+`FTDI---------------ESP-01`
 
 GND----------------GND
 
