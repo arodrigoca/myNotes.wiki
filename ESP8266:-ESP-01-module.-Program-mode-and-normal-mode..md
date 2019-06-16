@@ -18,4 +18,4 @@ After programming, just disconnect GPIO_0 from ground and connect module's reset
 
 Here is a VERY accurate representation of the pins on the module:
 
-![](https://github.com/arodrigoca/myNotes/blob/master/esp-01.png)
+![](https://github.com/arodrigoca/myNotes/blob/master/esp-01-pinout.png)
