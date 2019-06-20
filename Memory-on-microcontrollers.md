@@ -1,0 +1,1 @@
+-Usually, SRAM or user-data RAM refers to dynamic memory. It's just RAM. Arduino uno has 2048 bytes of SRAM and ESP8266 has 81920 bytes of SRAM.
